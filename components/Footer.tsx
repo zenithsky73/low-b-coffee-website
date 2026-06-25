@@ -33,7 +33,7 @@ export default function Footer() {
 
             <div className="space-y-3 text-gray-400">
               <p>Instagram: @lowb.id</p>
-              <p>Location: Coming Soon</p>
+              <p>Location: 798W+QF2, Dayu, Sinduharjo, Kec. Ngaglik, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55581</p>
               <p>Open Hours: Coming Soon</p>
             </div>
           </div>
