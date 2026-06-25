@@ -1,4 +1,12 @@
 export default function Footer() {
+  const navItems = [
+    { name: "Story", href: "#story" },
+    { name: "Menu", href: "#menu" },
+    { name: "Vibe", href: "#experience" },
+    { name: "Gallery", href: "#gallery" },
+    { name: "Visit", href: "#visit" },
+  ];
+
   return (
     <footer className="bg-black text-white px-6 py-16 border-t border-white/10">
       <div className="max-w-7xl mx-auto">
@@ -20,11 +28,15 @@ export default function Footer() {
             <p className="text-white font-semibold mb-4">Navigation</p>
 
             <div className="space-y-3 text-gray-400">
-              <p>Story</p>
-              <p>Menu</p>
-              <p>Vibe</p>
-              <p>Gallery</p>
-              <p>Visit</p>
+              {navItems.map((item) => (
+                <a
+                  key={item.name}
+                  href={item.href}
+                  className="block hover:text-orange-500 transition"
+                >
+                  {item.name}
+                </a>
+              ))}
             </div>
           </div>
 
@@ -32,9 +44,25 @@ export default function Footer() {
             <p className="text-white font-semibold mb-4">Connect</p>
 
             <div className="space-y-3 text-gray-400">
-              <p>Instagram: @lowb.id</p>
-              <p>Location: 798W+QF2, Dayu, Sinduharjo, Kec. Ngaglik, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55581</p>
-              <p>Open Hours: Coming Soon</p>
+              <a
+                href="https://instagram.com/lowb.id"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="block hover:text-orange-500 transition"
+              >
+                Instagram: @lowb.id
+              </a>
+
+              <a
+                href="https://maps.app.goo.gl/MkmFWqNzdj7XdJBn7"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="block hover:text-orange-500 transition"
+              >
+                Location: Sleman, Yogyakarta
+              </a>
+
+              <p>Open Hours: Opening Soon</p>
             </div>
           </div>
         </div>
