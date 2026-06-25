@@ -17,7 +17,7 @@ export default function Hero() {
         className="absolute inset-0 scale-110"
       >
         <Image
-          src="/images/hero/hero.jpg"
+          src="/images/hero/hero.png"
           alt="LOW-B Coffee"
           fill
           priority

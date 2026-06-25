@@ -97,11 +97,16 @@ export default function Menu() {
               </motion.div>
             ))}
           </div>
-
           <div className="text-center mt-14">
-            <button className="border border-white px-8 py-4 rounded-full hover:bg-white hover:text-black transition">
-              View Full Menu
-            </button>
+          <a
+            href="https://instagram.com/lowb.id"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-3 bg-orange-500 hover:bg-orange-600 text-white px-8 py-4 rounded-full font-semibold transition duration-300"
+          >
+            Discover Our Signature
+            <span>→</span>
+          </a>
           </div>
         </div>
       </FadeUp>
